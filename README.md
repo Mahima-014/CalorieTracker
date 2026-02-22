@@ -56,5 +56,3 @@ OPENAI_API_KEY=sk-xxxx...
 
 ---
 Happy tracking 🍽️ — tweak the prompt in `CalorieTracker.py` to get different output styles.
-# CalorieTracker
-
